@@ -1,0 +1,7 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 24.446 s <<< FAILURE! - in TestSuite
+runScenario(testrunner)  Time elapsed: 5.817 s  <<< FAILURE!
+java.lang.AssertionError: expected [Invalid quantity] but found [Proceed to Checkout]
+
